@@ -2,6 +2,8 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
+*.log
 
 # Virtual environments
 venv/
@@ -9,18 +11,23 @@ env/
 lln_env/
 .venv/
 
-# Django database and generated files
+# Django
 *.sqlite3
 staticfiles/
 media/
 
-# Secrets
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Editors and operating systems
+# Django local settings
+local_settings.py
+
+# Editors
 .vscode/
 .idea/
+
+# Operating system
 .DS_Store
 Thumbs.db
