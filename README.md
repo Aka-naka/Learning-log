@@ -85,6 +85,26 @@ Planned improvements include:
 
 Currently under development.
 
+## Screenshots
+
+### Homepage
+![Homepage](screenshots/Homepage.png)
+
+### Admin Dashboard
+![Admin](screenshots/Admin.png)
+
+### Post Object
+![Post Object](screenshots/Post-Object.png)
+
+### Users
+![Users](screenshots/Users.png)
+
+### Users - Additional View
+![Users 2](screenshots/Users-2.png)
+
+### Posts
+![Posts](screenshots/Posts.png)
+
 ---
 
 Built as part of my journey into software engineering, backend development, and eventually AI-driven applications.
